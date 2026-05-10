@@ -4,7 +4,7 @@
 // Self-contained monolithic script for Google Earth Engine (Code Editor).
 // No require(), no exports(), no external files required.
 // Version: 1.0.0 | License: MIT
-// DOI: [pending — to be assigned upon Zenodo deposit]
+// DOI: https://doi.org/10.5281/zenodo.20107843
 //
 // INTERNAL MODULES:
 //   [F1] EXTERNAL CONSISTENCY — MODIS MOD16A2
